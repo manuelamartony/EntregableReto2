@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestión de Gastos</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <h1>Registro de Gastos</h1>
+
+    <div class="filtros">
+      <div>
+        <label for="categoria">Categoria:</label>
+        <select id="categoria">
+          <option value="">Todos</option>
+          <option value="Alimentación">Alimentación</option>
+          <option value="Transporte">Transporte</option>
+          <option value="Vivienda">Vivienda</option>
+          <option value="Educación">Educación</option>
+          <option value="Salud">Salud</option>
+          <option value="Viajes">Viajes</option>
+          <option value="Deportes">Deportes</option>
+          <option value="Tecnología">Tecnología</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="mes">Mes:</label>
+        <select id="mes">
+          <option value="">Todos</option>
+          <option value="01">Enero</option>
+          <option value="02">Febrero</option>
+          <option value="03">Marzo</option>
+          <option value="04">Abril</option>
+          <option value="05">Mayo</option>
+          <option value="06">Junio</option>
+          <option value="07">Julio</option>
+          <option value="08">Agosto</option>
+          <option value="09">Septiembre</option>
+          <option value="10">Octubre</option>
+          <option value="11">Noviembre</option>
+          <option value="12">Diciembre</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="anio">Año:</label>
+        <select id="anio">
+          <option value="">Todos</option>
+        </select>
+      </div>
+      <div>
+        <button onclick="filtrarGastos()">Filtrar</button>
+        <button onclick="limpiarFiltros()">Limpiar</button>
+        <button onclick="abrirModal()">Agregar gasto</button>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Monto</th>
+          <th>Categoría</th>
+          <th>Fecha</th>
+          <th>Descripción</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="resumen">
+      <h3>Total Filtrado:</h3>
+      <div class="total" id="totalGastos">$0.00</div>
+    </div>
+
+    <!-- Modal -->
+    <div id="modalGasto" class="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2>Nuevo Gasto</h2>
+          <button class="close" onclick="cerrarModal()">&times;</button>
+        </div>
+        <form id="formGasto" onsubmit="guardarGasto(event)">
+          <div class="form-group">
+            <label for="monto">Monto:</label>
+            <input type="number" id="monto" step="0.01" required />
+          </div>
+
+          <div class="form-group">
+            <label for="categoriaModal">Categoría:</label>
+            <select id="categoriaModal" required>
+              <option value="">Seleccionar...</option>
+              <option value="Alimentación">Alimentación</option>
+              <option value="Transporte">Transporte</option>
+              <option value="Vivienda">Vivienda</option>
+              <option value="Salud">Salud</option>
+              <option value="Educación">Educación</option>
+              <option value="Viajes">Viajes</option>
+              <option value="Deportes">Deportes</option>
+              <option value="Tecnología">Tecnología</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="fecha">Fecha:</label>
+            <input type="date" id="fecha" required />
+          </div>
+
+          <div class="form-group">
+            <label for="descripcion">Descripción:</label>
+            <input type="text" id="descripcion" />
+          </div>
+
+          <button type="submit" class="btn-primary">Guardar Gasto</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="pantalla.js"></script>
+  </body>
+</html>

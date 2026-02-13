@@ -1,0 +1,28 @@
+{
+  "name": "entregablereto2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "nodemon --exec electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manuelamartony/EntregableReto2.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/manuelamartony/EntregableReto2/issues"
+  },
+  "homepage": "https://github.com/manuelamartony/EntregableReto2#readme",
+  "devDependencies": {
+    "electron": "^40.3.0",
+    "nodemon": "^3.1.11"
+  },
+  "dependencies": {
+    "sqlite3": "^5.1.7"
+  }
+}
