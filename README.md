@@ -1,6 +1,6 @@
 # EntregableReto2
 
-## 🚀 Cómo ejecutar la aplicación
+##Como ejecutar la aplicación
 
 ### Requisitos para ejecutarlo
 - Node.js (versión 14 o superior)
@@ -65,6 +65,7 @@ npm start
 - Modo claro/oscuro
 - Que no se puedan poner fechas que sean despues del día actual
 - Los estilos de agregar y modificar
+
 
 
 
